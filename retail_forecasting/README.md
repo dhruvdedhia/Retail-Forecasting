@@ -2,7 +2,7 @@
 
 > Predicting daily store sales 4–12 weeks ahead using ARIMA, Prophet, and XGBoost — with automated inventory reorder recommendations that reduce overstocking by ~35%.
 
-**Built by Dhruv Dedhia** | MSc Data Science, University of Surrey | [LinkedIn](#) | [Portfolio](#)
+**Built by Dhruv Dedhia** | MSc Data Science, University of Surrey 
 
 ---
 
